@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roasted Dreams - Premium Coffee</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap');
+        
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .font-sans { font-family: 'Inter', sans-serif; }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, #8B4513 0%, #D2691E 50%, #CD853F 100%);
+        }
+        
+        .coffee-bean {
+            background: radial-gradient(ellipse at center, #3E2723 0%, #5D4037 50%, #8D6E63 100%);
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+        }
+        
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .floating-bean {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+        }
+    </style>
+</head>
+<body class="font-sans bg-amber-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <div class="coffee-bean w-8 h-6"></div>
+                    <span class="font-serif text-2xl font-bold text-amber-900">Roasted Dreams</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-amber-600 font-medium transition-colors">Home</a>
+                    <a href="#products" class="text-gray-700 hover:text-amber-600 font-medium transition-colors">Products</a>
+                    <a href="#about" class="text-gray-700 hover:text-amber-600 font-medium transition-colors">About</a>
+                    <a href="#contact" class="text-gray-700 hover:text-amber-600 font-medium transition-colors">Contact</a>
+                </div>
+                <button class="bg-amber-600 text-white px-6 py-2 rounded-full hover:bg-amber-700 transition-colors font-medium">
+                    Shop Now
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center relative overflow-hidden">
+        <div class="floating-bean coffee-bean w-12 h-8 absolute top-20 left-10 opacity-20"></div>
+        <div class="floating-bean coffee-bean w-8 h-5 absolute top-40 right-20 opacity-30" style="animation-delay: -2s;"></div>
+        <div class="floating-bean coffee-bean w-10 h-6 absolute bottom-32 left-1/4 opacity-25" style="animation-delay: -4s;"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+            <div class="text-white">
+                <h1 class="font-serif text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                    Wake Up to
+                    <span class="text-amber-200">Perfect</span>
+                    Coffee
+                </h1>
+                <p class="text-xl mb-8 text-amber-100 leading-relaxed">
+                    From bean to cup, we craft exceptional coffee experiences that awaken your senses and fuel your passion.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="bg-white text-amber-900 px-8 py-4 rounded-full font-semibold hover:bg-amber-100 transition-colors">
+                        Explore Our Blends
+                    </button>
+                    <button class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-amber-900 transition-colors">
+                        Learn Our Story
+                    </button>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">☕</div>
+                        <h3 class="font-serif text-2xl font-bold text-white mb-4">Today's Special</h3>
+                        <p class="text-amber-100 mb-6">Ethiopian Single Origin - Notes of chocolate and citrus</p>
+                        <div class="text-3xl font-bold text-amber-200 mb-4">$24.99</div>
+                        <button class="bg-amber-600 text-white px-6 py-3 rounded-full hover:bg-amber-700 transition-colors font-medium w-full">
+                            Order Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-gray-900 mb-4">Our Coffee Collection</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Carefully sourced from the world's finest coffee regions and roasted to perfection</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card bg-amber-50 rounded-2xl p-6 border border-amber-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">🌱</div>
+                        <h3 class="font-serif text-2xl font-bold text-gray-900 mb-2">Morning Blend</h3>
+                        <p class="text-gray-600 mb-4">A smooth, balanced blend perfect for starting your day</p>
+                        <div class="text-2xl font-bold text-amber-600 mb-4">$19.99</div>
+                    </div>
+                    <div class="space-y-2 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-600">Origin:</span>
+                            <span class="font-medium">Colombia & Brazil</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-600">Roast:</span>
+                            <span class="font-medium">Medium</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-600">Notes:</span>
+                            <span class="font-medium">Caramel, Nuts</span>
+                        </div>
+                    </div>
+                    <button class="w-full bg-amber-600 text-white py-3 rounded-full hover:bg-amber-700 transition-colors font-medium">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card bg-amber-50 rounded-2xl p-6 border border-amber-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">🔥</div>
+                        <h3 class="font-serif text-2xl font-bold text-gray-900 mb-2">Dark Roast</h3>
+                        <p class="text-gray-600 mb-4">Bold and intense with a rich, smoky finish</p>
+                        <div class="text-2xl font-bold text-amber-600 mb-4">$22.99</div>
+                    </div>
+                    <div class="space-y-2 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-600">Origin:</span>
+                            <span class="font-medium">Guatemala</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-600">Roast:</span>
+                            <span class="font-medium">Dark</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-600">Notes:</span>
+                            <span class="font-medium">Chocolate, Smoke</span>
+                        </div>
+                    </div>
+                    <button class="w-full bg-amber-600 text-white py-3 rounded-full hover:bg-amber-700 transition-colors font-medium">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card bg-amber-50 rounded-2xl p-6 border border-amber-100">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">✨</div>
+                        <h3 class="font-serif text-2xl font-bold text-gray-900 mb-2">Premium Single Origin</h3>
+                        <p class="text-gray-600 mb-4">Exclusive Ethiopian beans with complex flavor profile</p>
+                        <div class="text-2xl font-bold text-amber-600 mb-4">$29.99</div>
+                    </div>
+                    <div class="space-y-2 mb-6">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-600">Origin:</span>
+                            <span class="font-medium">Ethiopia</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-600">Roast:</span>
+                            <span class="font-medium">Light-Medium</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-600">Notes:</span>
+                            <span class="font-medium">Berry, Floral</span>
+                        </div>
+                    </div>
+                    <button class="w-full bg-amber-600 text-white py-3 rounded-full hover:bg-amber-700 transition-colors font-medium">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-amber-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold mb-6">Our Coffee Journey</h2>
+                    <p class="text-xl text-amber-100 mb-6 leading-relaxed">
+                        For over 20 years, we've been passionate about bringing you the world's finest coffee. From the highlands of Ethiopia to the mountains of Colombia, we work directly with farmers to ensure quality and sustainability.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-amber-200 mb-2">50+</div>
+                            <div class="text-amber-100">Coffee Farms</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-amber-200 mb-2">15</div>
+                            <div class="text-amber-100">Countries</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-amber-200 mb-2">100K+</div>
+                            <div class="text-amber-100">Happy Customers</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-amber-200 mb-2">20+</div>
+                            <div class="text-amber-100">Years Experience</div>
+                        </div>
+                    </div>
+                    <button class="bg-amber-600 text-white px-8 py-4 rounded-full hover:bg-amber-700 transition-colors font-medium">
+                        Learn More About Us
+                    </button>
+                </div>
+                <div class="relative">
+                    <div class="bg-amber-800/50 rounded-3xl p-8 backdrop-blur-sm border border-amber-700">
+                        <div class="text-center">
+                            <div class="text-8xl mb-6">🌍</div>
+                            <h3 class="font-serif text-2xl font-bold mb-4">Sustainable Sourcing</h3>
+                            <p class="text-amber-100 leading-relaxed">
+                                We believe in ethical sourcing and fair trade practices. Every cup you enjoy supports coffee farming communities around the world.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-gray-900 mb-4">Get In Touch</h2>
+                <p class="text-xl text-gray-600">Have questions about our coffee? We'd love to hear from you!</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="font-serif text-2xl font-bold text-gray-900 mb-6">Contact Information</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="text-2xl">📍</div>
+                            <div>
+                                <div class="font-medium text-gray-900">Visit Our Roastery</div>
+                                <div class="text-gray-600">123 Coffee Street, Bean City, BC 12345</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="text-2xl">📞</div>
+                            <div>
+                                <div class="font-medium text-gray-900">Call Us</div>
+                                <div class="text-gray-600">(555) 123-COFFEE</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="text-2xl">✉️</div>
+                            <div>
+                                <div class="font-medium text-gray-900">Email Us</div>
+                                <div class="text-gray-600">hello@roasteddreams.com</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="space-y-6" onsubmit="handleSubmit(event)">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Name</label>
+                        <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500" required>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                        <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500" required>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                        <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-amber-600 text-white py-3 rounded-lg hover:bg-amber-700 transition-colors font-medium">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="coffee-bean w-8 h-6"></div>
+                        <span class="font-serif text-2xl font-bold">Roasted Dreams</span>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">
+                        Crafting exceptional coffee experiences since 2003. From bean to cup, we're passionate about quality.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#products" class="hover:text-white transition-colors">Products</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Products</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Coffee Beans</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Ground Coffee</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Coffee Equipment</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Gift Sets</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <button class="text-2xl hover:text-amber-400 transition-colors">📘</button>
+                        <button class="text-2xl hover:text-amber-400 transition-colors">📷</button>
+                        <button class="text-2xl hover:text-amber-400 transition-colors">🐦</button>
+                        <button class="text-2xl hover:text-amber-400 transition-colors">📌</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Roasted Dreams Coffee. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Handle form submission
+        function handleSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+            const formData = new FormData(form);
+            
+            // Show success message
+            alert('Thank you for your message! We\'ll get back to you soon.');
+            form.reset();
+        }
+
+        // Add to cart functionality
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('Add to Cart')) {
+                button.addEventListener('click', function() {
+                    const productCard = this.closest('.product-card');
+                    const productName = productCard.querySelector('h3').textContent;
+                    alert(`${productName} added to cart!`);
+                });
+            }
+        });
+
+        // Shop Now and Order Now buttons
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('Shop Now') || button.textContent.includes('Order Now')) {
+                button.addEventListener('click', function() {
+                    document.querySelector('#products').scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                });
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'983e3c6537bebc4c',t:'MTc1ODY3NDQ4NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
